@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KazBurger — Настоящие бургеры Казахстана</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-color: #fff8ee;
+      color: #2c1810;
+    }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url('https://images.unsplash.com/photo-1606755962773-0e8cf02a5c18') center/cover no-repeat;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 64px;
+      text-transform: uppercase;
+      margin: 0;
+      color: #ffb347;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    }
+
+    header p {
+      font-size: 22px;
+      max-width: 600px;
+      margin: 20px auto;
+      line-height: 1.6;
+    }
+
+    header a {
+      text-decoration: none;
+      background: #c0392b;
+      color: #fff;
+      padding: 15px 40px;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    header a:hover {
+      background: #a93226;
+    }
+
+    section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .why, .menu, .team {
+      background: #fff8ee;
+    }
+
+    .why h2, .menu h2, .team h2 {
+      font-size: 36px;
+      color: #6b2e13;
+      margin-bottom: 20px;
+    }
+
+    .why__items, .menu__items {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .why__item, .menu__item {
+      background: #ffe0b2;
+      border-radius: 15px;
+      padding: 25px;
+      width: 280px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .why__item h3, .menu__item h3 {
+      color: #b03a2e;
+    }
+
+    .menu__item img {
+      width: 100%;
+      border-radius: 10px;
+      height: 180px;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .menu__price {
+      font-weight: bold;
+      font-size: 18px;
+      color: #6b2e13;
+      margin-top: 10px;
+    }
+
+    .reviews {
+      background: #fff0d5;
+    }
+
+    .reviews__cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .review {
+      background: #fff;
+      border-radius: 15px;
+      padding: 20px;
+      width: 300px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      border-top: 6px solid #d35400;
+    }
+
+    .review p {
+      font-style: italic;
+      color: #4a2b17;
+    }
+
+    .team__members {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      margin-top: 30px;
+    }
+
+    .member {
+      background: #ffe0b2;
+      border-radius: 15px;
+      padding: 20px;
+      width: 250px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .member img {
+      width: 100%;
+      border-radius: 10px;
+      height: 200px;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    form {
+      background: #fff0d5;
+      padding: 40px;
+      border-radius: 15px;
+      max-width: 500px;
+      margin: 0 auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    form button {
+      background: #c0392b;
+      border: none;
+      padding: 15px 25px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      color: #fff;
+      transition: 0.3s;
+    }
+
+    form button:hover {
+      background: #a93226;
+    }
+
+    footer {
+      background: #2c1810;
+      color: #fff;
+      text-align: center;
+      padding: 20px 10px;
+    }
+
+    footer p {
+      margin: 0;
+      color: #f4d03f;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>KazBurger</h1>
+    <p>Настоящие бургеры по-казахстански — сочные, сытные и приготовленные с душой!</p>
+    <a href="#order">Заказать сейчас</a>
+  </header>
+
+  <section class="why">
+    <h2>Почему выбирают нас?</h2>
+    <div class="why__items">
+      <div class="why__item">
+        <h3>🇰🇿 Местные продукты</h3>
+        <p>Свежие продукты только от казахстанских фермеров — натурально и вкусно!</p>
+      </div>
+      <div class="why__item">
+        <h3>🔥 Домашний вкус</h3>
+        <p>Готовим как дома: на огне, с любовью и без спешки.</p>
+      </div>
+      <div class="why__item">
+        <h3>🚗 Быстрая доставка</h3>
+        <p>Привезём бургер горячим прямо к вашему дому в Астане.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🍔 МЕНЮ -->
+  <section class="menu" id="menu">
+    <h2>Наше меню</h2>
+    <div class="menu__items">
+
+      <div class="menu__item">
+        <img src="https://images.unsplash.com/photo-1606756790138-76e7cfd6d5a2" alt="Астана Бургер">
+        <h3>Астана Бургер</h3>
+        <p>Классический бургер с говядиной, сыром чеддер и фирменным соусом KazBurger.</p>
+        <div class="menu__price">2 500 ₸</div>
+      </div>
+
+      <div class="menu__item">
+        <img src="https://images.unsplash.com/photo-1603190287605-e6ade32fa852" alt="Шымкент Острый">
+        <h3>Шымкент Острый</h3>
+        <p>Пикантный бургер с перцем чили и соусом BBQ — для настоящих любителей острого!</p>
+        <div class="menu__price">2 800 ₸</div>
+      </div>
+
+      <div class="menu__item">
+        <img src="https://images.unsplash.com/photo-1615719413546-198b25453f85" alt="Конина Спешиал">
+        <h3>Конина Спешиал</h3>
+        <p>Фирменный бургер из конины с луковым конфитюром и сливочным соусом.</p>
+        <div class="menu__price">3 200 ₸</div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="reviews">
+    <h2>Отзывы наших гостей</h2>
+    <div class="reviews__cards">
+      <div class="review">
+        <p>“Лучшие бургеры в Казахстане! Продукты свежие, котлета просто 🔥”</p>
+        <strong>Алия, Алматы</strong>
+      </div>
+      <div class="review">
+        <p>“Доставка супер, бургер сочный и ароматный. Мой любимый — с кониной.”</p>
+        <strong>Нурлан, Астана</strong>
+      </div>
+      <div class="review">
+        <p>“Очень атмосферно, видно, что готовят с душой. Спасибо KazBurger!”</p>
+        <strong>Диана, Шымкент</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="team">
+    <h2>Наша команда</h2>
+    <div class="team__members">
+      <div class="member">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4" alt="Шеф-повар">
+        <h3>Айдос Смагулов</h3>
+        <p>Шеф-повар</p>
+        <p>Создаёт уникальные рецепты бургеров с казахским характером.</p>
+      </div>
+      <div class="member">
+        <img src="https://images.unsplash.com/photo-1550525811-e5869dd03032" alt="Бармен">
+        <h3>Жанна Иманбаева</h3>
+        <p>Бармен</p>
+        <p>Готовит идеальные напитки, айран и лимонад для наших гостей.</p>
+      </div>
+      <div class="member">
+        <img src="https://images.unsplash.com/photo-1603415526960-f7e0328c63b1" alt="Администратор">
+        <h3>Ермек Ахметов</h3>
+        <p>Администратор</p>
+        <p>Следит за сервисом и вашим комфортом в нашем ресторане.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="order">
+    <h2>Сделать заказ</h2>
+    <form>
+      <input type="text" placeholder="Ваше имя" required>
+      <input type="tel" placeholder="Телефон" required>
+      <textarea placeholder="Ваш заказ (например: 2 КазБургера + айран)" rows="4" required></textarea>
+      <button type="submit">Отправить заказ</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 KazBurger | Астана, Казахстан</p>
+  </footer>
+
+</body>
+</html>
